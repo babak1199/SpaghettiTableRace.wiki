@@ -1,6 +1,6 @@
 # Welcome to SpaghettiTableRace
 
-![Schematic]([[https://github.com/babak1199/SpaghettiTableRace/blob/master/Images/SchematicProblem.png|alt=octocat]])
+![Schematic](https://github.com/babak1199/SpaghettiTableRace/blob/master/Images/SchematicProblem.png|alt=scheme)
 
 SpaghettiTableRace
 
