@@ -1,8 +1,6 @@
 # Welcome to SpaghettiTableRace
 
-![Schematic]([[https://github.com/babak1199/SpaghettiTableRace/blob/master/Images/SchematicProblem.png|alt=SchematicProblem]])
-
-SpaghettiTableRace
+![Schematic](https://github.com/babak1199/SpaghettiTableRace/blob/master/Images/SchematicProblem.png)
 
 This C# console application is designed to show race condition and deadlock. A race condition occurs when two threads access a shared variable at the same time. The first thread reads the variable, and the second thread reads the same value from the variable. A deadlock occurs when two threads each lock a different variable at the same time and then try to lock the variable that the other thread already locked. As a result, each thread stops executing and waits for the other thread to release the variable.
 
